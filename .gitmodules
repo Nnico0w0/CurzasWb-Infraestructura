@@ -1,0 +1,6 @@
+[submodule "strapi-curzas"]
+	path = strapi-curzas
+	url = https://github.com/Nnico0w0/strapi-curzas.git
+[submodule "curza-web-frontend"]
+	path = curza-web-frontend
+	url = https://github.com/linkerx/curza-web-frontend.git
