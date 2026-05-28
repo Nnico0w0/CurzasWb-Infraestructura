@@ -1,0 +1,11 @@
+db_data/
+frontend/*
+backend/*
+.env
+.DS_Store
+.idea
+.vscode
+*.log
+*.bak
+*.tmp
+*.swp
