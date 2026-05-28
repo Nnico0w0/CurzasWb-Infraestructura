@@ -79,7 +79,7 @@ strapi-curzas/          ← este repo
 ```
 
 > [!WARNING]
-> El `docker-compose.yml` espera que el frontend esté en `./frontend` y el backend en `./backend`. Respetá esa estructura al clonar.
+> El `docker-compose.yml` espera que el frontend esté en `${DIR_FRONTEND}` y el backend en `${DIR_BACKEND}`. Respetá esa estructura al clonar.
 
 ---
 
